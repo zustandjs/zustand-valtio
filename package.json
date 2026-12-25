@@ -83,6 +83,6 @@
     "zustand-valtio": "link:"
   },
   "peerDependencies": {
-    "valtio": ">=1.0.0"
+    "valtio": "^1.0.0 || ^2.0.0"
   }
 }
